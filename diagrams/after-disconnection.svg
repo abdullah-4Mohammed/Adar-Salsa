@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">After the connection ends</title>
+<desc id="d">The receiving node processes a new observation with its own model and retained knowledge. The link to the sender is gone.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6857"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a5e18"/></marker></defs>
+<rect width="960" height="220" rx="14" fill="#ffffff"/>
+<rect x="30" y="24" width="680" height="172" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="48" y="51.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Receiving node</text>
+<rect x="56" y="84" width="170" height="64" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="141.0" y="121.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">New observation</text>
+<rect x="276" y="84" width="200" height="64" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="376.0" y="112.0" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Local model with</text>
+<text x="376.0" y="130.6" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">retained knowledge</text>
+<rect x="526" y="84" width="160" height="64" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="606.0" y="121.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Result</text>
+<polyline points="226,116 275,116" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="476,116 525,116" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="790" y="84" width="140" height="64" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="860.0" y="121.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Sending node</text>
+<polyline points="710,116 790,116" fill="none" stroke="#6f6857" stroke-width="1.7" stroke-dasharray="6 5"/>
+<path d="M738 104l24 24M762 104l-24 24" stroke="#b3261e" stroke-width="3"/>
+</svg>

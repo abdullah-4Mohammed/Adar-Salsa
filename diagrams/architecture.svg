@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 856" width="960" height="856" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Salsa between two nodes</title>
+<desc id="d">Two nodes follow the same thirteen steps. They exchange skill alignment, settled meanings, hints and feedback under the Salsa protocol. Data and models stay at each node.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6857"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a5e18"/></marker></defs>
+<rect width="960" height="856" rx="14" fill="#ffffff"/>
+<rect x="30" y="24" width="330" height="808" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="48" y="51.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Node A</text>
+<rect x="600" y="24" width="330" height="808" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="618" y="51.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Node B</text>
+<rect x="402" y="60" width="156" height="736" rx="12" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="480" y="89.2" font-size="15" fill="#7a5e18" font-weight="700" text-anchor="middle">Salsa protocol</text>
+<rect x="81" y="60" width="228" height="196" rx="10" fill="none" stroke="#cfc5b0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="195" y="82.5" font-size="13" fill="#6f6857" font-weight="600" text-anchor="middle">Setup</text>
+<rect x="95" y="100" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="123.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Acquire the hint skill</text>
+<rect x="95" y="152" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="195.0" y="175.9" font-size="14" fill="#1a1a18" font-weight="600" text-anchor="middle">Align skills</text>
+<rect x="95" y="204" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="227.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Train the task model</text>
+<rect x="95" y="288" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="311.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Local observations</text>
+<rect x="95" y="340" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="363.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Feature extraction</text>
+<rect x="95" y="392" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="415.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Manifest construction</text>
+<rect x="95" y="444" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="467.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Soft pattern grouping</text>
+<rect x="95" y="496" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="519.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Local learning</text>
+<rect x="95" y="548" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="195.0" y="571.9" font-size="14" fill="#1a1a18" font-weight="600" text-anchor="middle">Settle values and groups</text>
+<rect x="95" y="600" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="195.0" y="623.9" font-size="14" fill="#1a1a18" font-weight="600" text-anchor="middle">Create and interpret hints</text>
+<rect x="95" y="652" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="675.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Adapt the task model</text>
+<rect x="95" y="704" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="195.0" y="719.6" font-size="12.5" fill="#1a1a18" font-weight="600" text-anchor="middle">Evaluate, then keep</text>
+<text x="195.0" y="735.1" font-size="12.5" fill="#1a1a18" font-weight="600" text-anchor="middle">or roll back</text>
+<rect x="95" y="756" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="195.0" y="779.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Retained knowledge</text>
+<polyline points="195,138 195,151" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,190 195,203" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,242 195,287" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,326 195,339" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,378 195,391" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,430 195,443" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,482 195,495" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,534 195,547" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,586 195,599" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,638 195,651" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,690 195,703" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="195,742 195,755" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="95,768 67,768 67,619 94,619" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="95,782 45,782 45,307 94,307" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="651" y="60" width="228" height="196" rx="10" fill="none" stroke="#cfc5b0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="765" y="82.5" font-size="13" fill="#6f6857" font-weight="600" text-anchor="middle">Setup</text>
+<rect x="665" y="100" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="123.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Acquire the hint skill</text>
+<rect x="665" y="152" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="765.0" y="175.9" font-size="14" fill="#1a1a18" font-weight="600" text-anchor="middle">Align skills</text>
+<rect x="665" y="204" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="227.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Train the task model</text>
+<rect x="665" y="288" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="311.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Local observations</text>
+<rect x="665" y="340" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="363.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Feature extraction</text>
+<rect x="665" y="392" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="415.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Manifest construction</text>
+<rect x="665" y="444" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="467.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Soft pattern grouping</text>
+<rect x="665" y="496" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="519.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Local learning</text>
+<rect x="665" y="548" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="765.0" y="571.9" font-size="14" fill="#1a1a18" font-weight="600" text-anchor="middle">Settle values and groups</text>
+<rect x="665" y="600" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="765.0" y="623.9" font-size="14" fill="#1a1a18" font-weight="600" text-anchor="middle">Create and interpret hints</text>
+<rect x="665" y="652" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="675.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Adapt the task model</text>
+<rect x="665" y="704" width="200" height="38" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="765.0" y="719.6" font-size="12.5" fill="#1a1a18" font-weight="600" text-anchor="middle">Evaluate, then keep</text>
+<text x="765.0" y="735.1" font-size="12.5" fill="#1a1a18" font-weight="600" text-anchor="middle">or roll back</text>
+<rect x="665" y="756" width="200" height="38" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="765.0" y="779.9" font-size="14" fill="#1a1a18" font-weight="400" text-anchor="middle">Retained knowledge</text>
+<polyline points="765,138 765,151" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,190 765,203" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,242 765,287" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,326 765,339" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,378 765,391" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,430 765,443" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,482 765,495" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,534 765,547" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,586 765,599" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,638 765,651" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,690 765,703" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="765,742 765,755" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="865,768 893,768 893,619 866,619" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="865,782 915,782 915,307 866,307" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="296,171 664,171" fill="none" stroke="#7a5e18" stroke-width="2.2" marker-end="url(#b)" marker-start="url(#b)"/>
+<rect x="418" y="159" width="124" height="24" rx="6" fill="#f8f0da"/>
+<text x="480" y="175.9" font-size="14" fill="#7a5e18" font-weight="600" text-anchor="middle">Skill alignment</text>
+<polyline points="296,567 664,567" fill="none" stroke="#7a5e18" stroke-width="2.2" marker-end="url(#b)" marker-start="url(#b)"/>
+<rect x="418" y="555" width="124" height="24" rx="6" fill="#f8f0da"/>
+<text x="480" y="571.9" font-size="14" fill="#7a5e18" font-weight="600" text-anchor="middle">Settled meanings</text>
+<polyline points="296,619 664,619" fill="none" stroke="#7a5e18" stroke-width="2.2" marker-end="url(#b)" marker-start="url(#b)"/>
+<rect x="418" y="607" width="124" height="24" rx="6" fill="#f8f0da"/>
+<text x="480" y="623.9" font-size="14" fill="#7a5e18" font-weight="600" text-anchor="middle">Hints</text>
+<polyline points="296,723 664,723" fill="none" stroke="#7a5e18" stroke-width="2.2" marker-end="url(#b)" marker-start="url(#b)"/>
+<rect x="418" y="711" width="124" height="24" rx="6" fill="#f8f0da"/>
+<text x="480" y="727.9" font-size="14" fill="#7a5e18" font-weight="600" text-anchor="middle">Feedback</text>
+</svg>

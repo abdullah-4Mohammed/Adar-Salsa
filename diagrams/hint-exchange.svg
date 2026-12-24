@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How a hint travels</title>
+<desc id="d">The sender updates, settles meanings and builds a hint. The receiver verifies and matches it, decides, adapts, and keeps or rolls back. Clarification, a reply and outcome feedback return to the sender.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6857"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a5e18"/></marker></defs>
+<rect width="960" height="640" rx="14" fill="#ffffff"/>
+<rect x="30" y="24" width="300" height="592" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="48" y="51.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Sending node</text>
+<rect x="580" y="24" width="350" height="592" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="598" y="51.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Receiving node</text>
+<rect x="70" y="66" width="220" height="48" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="180.0" y="95.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Local update</text>
+<rect x="70" y="144" width="220" height="48" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="180.0" y="173.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Settle values and groups</text>
+<rect x="70" y="222" width="220" height="48" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="180.0" y="251.2" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Build and check the hint</text>
+<polyline points="180,114 180,143" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="180,192 180,221" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="645" y="222" width="220" height="48" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="755.0" y="251.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Verify, interpret and match</text>
+<rect x="645" y="318" width="220" height="48" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="755.0" y="347.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Confidence decision</text>
+<rect x="645" y="414" width="220" height="48" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="755.0" y="443.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Adapt and evaluate</text>
+<rect x="605" y="540" width="140" height="44" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="675.0" y="567.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Roll back</text>
+<rect x="765" y="540" width="140" height="44" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="835.0" y="567.2" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Keep</text>
+<polyline points="290,236 644,236" fill="none" stroke="#7a5e18" stroke-width="2.2" marker-end="url(#b)"/>
+<text x="455" y="226.9" font-size="14" fill="#7a5e18" font-weight="700" text-anchor="middle">Hint</text>
+<polyline points="645,258 520,258 520,288 250,288 250,271" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="425" y="308.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Clarification, fit report</text>
+<polyline points="645,342 180,342 180,271" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="425" y="362.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Accepted or rejected</text>
+<polyline points="755,270 755,317" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="755,366 755,413" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="765" y="394.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="start">Accept or reduce</text>
+<polyline points="755,462 755,502 675,502 675,539" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="755,502 835,502 835,539" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="765" y="486.6" font-size="13" fill="#1a1a18" font-weight="600" text-anchor="start">Result holds?</text>
+<text x="655" y="524.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">No</text>
+<text x="858" y="524.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Yes</text>
+<polyline points="675,584 675,600 110,600 110,271" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="835,584 835,600 675,600" fill="none" stroke="#6f6857" stroke-width="1.7"/>
+<text x="455" y="590.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Outcome feedback</text>
+</svg>

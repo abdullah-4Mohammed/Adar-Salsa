@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 900" width="960" height="900" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How the receiver decides</title>
+<desc id="d">Observations become features and manifests, which are softly matched with the hint to make soft targets. The receiver compares confidence, then accepts, reduces or rejects, checks the result, and keeps or rolls back.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6857"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a5e18"/></marker></defs>
+<rect width="960" height="900" rx="14" fill="#ffffff"/>
+<rect x="120" y="30" width="200" height="46" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="220.0" y="58.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Local observations</text>
+<rect x="380" y="30" width="200" height="46" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="480.0" y="58.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Features</text>
+<rect x="640" y="30" width="200" height="46" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="740.0" y="58.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Manifests</text>
+<polyline points="320,53 379,53" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="580,53 639,53" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="120" y="120" width="200" height="46" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="220.0" y="148.2" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Hint</text>
+<rect x="380" y="120" width="200" height="46" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="480.0" y="148.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Soft matching</text>
+<polyline points="740,76 740,98 480,98 480,119" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="320,143 379,143" fill="none" stroke="#7a5e18" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="380" y="210" width="200" height="46" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="480.0" y="238.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Soft learning targets</text>
+<polyline points="480,166 480,209" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="360" y="300" width="240" height="46" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="480.0" y="328.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Own label for this group?</text>
+<polyline points="480,256 480,299" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="120" y="390" width="220" height="46" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="230.0" y="418.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Compare confidences</text>
+<polyline points="360,323 230,323 230,389" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="296" y="312.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Yes</text>
+<polyline points="600,323 800,323 800,503 621,503" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="700" y="312.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">No</text>
+<text x="812" y="400.4" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="start">Sender&#x27;s</text>
+<text x="812" y="416.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="start">confidence</text>
+<text x="812" y="432.7" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="start">decides</text>
+<rect x="340" y="478" width="280" height="50" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="480.0" y="508.2" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Accept, reduce or reject?</text>
+<polyline points="230,436 230,494 339,494" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="110" y="586" width="200" height="46" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="210.0" y="614.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">No change</text>
+<polyline points="340,514 210,514 210,585" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="250" y="556.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Reject</text>
+<rect x="360" y="586" width="340" height="46" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="530.0" y="614.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Adapt the model and evaluate</text>
+<polyline points="430,528 430,585" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="580,528 580,585" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="396" y="561.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Accept</text>
+<text x="612" y="561.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Reduce</text>
+<rect x="420" y="676" width="220" height="46" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="530.0" y="704.2" font-size="15" fill="#1a1a18" font-weight="600" text-anchor="middle">Does the result hold?</text>
+<polyline points="530,632 530,675" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="360" y="770" width="150" height="44" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="435.0" y="797.2" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Keep</text>
+<rect x="550" y="770" width="150" height="44" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="625.0" y="797.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Roll back</text>
+<polyline points="530,722 530,746 435,746 435,769" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="530,746 625,746 625,769" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="412" y="756.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">Yes</text>
+<text x="645" y="756.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">No</text>
+<rect x="360" y="842" width="340" height="40" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="530.0" y="867.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Feedback to the sender</text>
+<polyline points="435,814 435,841" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="625,814 625,841" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="210,632 210,862 359,862" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+</svg>

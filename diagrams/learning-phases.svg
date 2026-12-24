@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Salsa learning phases</title>
+<desc id="d">Phases 0, 1 and 2 are the setup. Phases 3 and 4 repeat as new data and new outcomes arrive.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f6857"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a5e18"/></marker></defs>
+<rect width="960" height="640" rx="14" fill="#ffffff"/>
+<rect x="30" y="24" width="900" height="262" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="48" y="51.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Setup</text>
+<rect x="30" y="336" width="900" height="280" rx="12" fill="#fbf8f2" stroke="#cfc5b0" stroke-width="1.5"/>
+<text x="48" y="363.2" font-size="15" fill="#1a1a18" font-weight="700" text-anchor="start">Repeats</text>
+<rect x="70" y="64" width="500" height="42" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="320.0" y="90.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Public reference data</text>
+<rect x="650" y="64" width="240" height="42" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="770.0" y="90.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">Local labelled data</text>
+<rect x="70" y="164" width="240" height="86" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="190.0" y="202.7" font-size="16" fill="#1a1a18" font-weight="600" text-anchor="middle">Phase 0</text>
+<text x="190.0" y="222.5" font-size="16" fill="#1a1a18" font-weight="600" text-anchor="middle">Learn the hint skill</text>
+<rect x="360" y="164" width="240" height="86" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="480.0" y="202.7" font-size="16" fill="#1a1a18" font-weight="600" text-anchor="middle">Phase 1</text>
+<text x="480.0" y="222.5" font-size="16" fill="#1a1a18" font-weight="600" text-anchor="middle">Practise and align</text>
+<rect x="650" y="164" width="240" height="86" rx="8" fill="#f8f0da" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="770.0" y="202.7" font-size="16" fill="#1a1a18" font-weight="600" text-anchor="middle">Phase 2</text>
+<text x="770.0" y="222.5" font-size="16" fill="#1a1a18" font-weight="600" text-anchor="middle">Train the task model</text>
+<polyline points="190,106 190,163" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="480,106 480,163" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="770,106 770,163" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="310,207 359,207" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="600,207 649,207" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="770,250 770,312 415,312 415,423" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<rect x="70" y="442" width="170" height="50" rx="8" fill="#ffffff" stroke="#6f6857" stroke-width="1.5"/>
+<text x="155.0" y="472.2" font-size="15" fill="#1a1a18" font-weight="400" text-anchor="middle">New local data</text>
+<rect x="300" y="424" width="230" height="86" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="415.0" y="462.7" font-size="16" fill="#ffffff" font-weight="600" text-anchor="middle">Phase 3</text>
+<text x="415.0" y="482.5" font-size="16" fill="#ffffff" font-weight="600" text-anchor="middle">Update and learn locally</text>
+<rect x="610" y="424" width="230" height="86" rx="8" fill="#7a5e18" stroke="#7a5e18" stroke-width="1.5"/>
+<text x="725.0" y="462.7" font-size="16" fill="#ffffff" font-weight="600" text-anchor="middle">Phase 4</text>
+<text x="725.0" y="482.5" font-size="16" fill="#ffffff" font-weight="600" text-anchor="middle">Exchange hints</text>
+<polyline points="240,467 299,467" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="530,467 609,467" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<polyline points="840,467 880,467 880,390 725,390 725,423" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="800" y="380.6" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">While improving</text>
+<polyline points="725,510 725,560 415,560 415,511" fill="none" stroke="#6f6857" stroke-width="1.7" marker-end="url(#a)"/>
+<text x="570" y="584.5" font-size="13" fill="#1a1a18" font-weight="400" text-anchor="middle">When a settled announcement needs a local update</text>
+</svg>
